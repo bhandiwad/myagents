@@ -1,0 +1,118 @@
+{
+  "_meta": {
+    "purpose": "Mock data for India KYC connectors. Loaded by verticals/kyc/connectors/_fixtures.py. Edit freely — restart backend to refresh.",
+    "subjects": [
+      "Aarav Mehta (clean individual)",
+      "Prakash Industries Pvt Ltd / Vikram Joshi (SME, mostly clean)",
+      "Rohan Khanna (HNWI with PEP and offshore findings)",
+      "Sunil Verma (sanctions hit — should escalate)"
+    ]
+  },
+  "pep": {
+    "records": [
+      {
+        "name": "Rohan Khanna",
+        "country": "IN",
+        "role": "Former MLA (State Legislative Assembly, Maharashtra)",
+        "tier": 2,
+        "source": "https://eci.gov.in/elected-members/legislative-assemblies/"
+      },
+      {
+        "name": "Anjali Khanna",
+        "country": "IN",
+        "role": "Spouse of PEP (Rohan Khanna)",
+        "tier": 2,
+        "source": "https://opensanctions.org/datasets/peps/"
+      }
+    ]
+  },
+  "sanctions": {
+    "records": [
+      {
+        "name": "Sunil Verma",
+        "list": "UN Consolidated Sanctions (illustrative)",
+        "designation": "DPRK procurement network — frozen assets",
+        "source": "https://main.un.org/securitycouncil/en/content/un-sc-consolidated-list"
+      }
+    ]
+  },
+  "adverse_media": {
+    "records": [
+      {
+        "subject": "Rohan Khanna",
+        "headline": "ED issues notice to former MLA Rohan Khanna in disproportionate-assets probe",
+        "outlet": "The Indian Express (illustrative)",
+        "date": "2025-08-14",
+        "severity": "high",
+        "url": "https://indianexpress.com/article/illustrative/rohan-khanna-ed-notice/"
+      },
+      {
+        "subject": "Vikram Joshi",
+        "headline": "Prakash Industries wins MSME export award",
+        "outlet": "Business Standard (illustrative)",
+        "date": "2026-01-12",
+        "severity": "positive",
+        "url": "https://www.business-standard.com/illustrative/prakash-industries-msme-award"
+      },
+      {
+        "subject": "Sunil Verma",
+        "headline": "Interpol Red Notice issued for Sunil Verma over alleged sanctions evasion",
+        "outlet": "Reuters (illustrative)",
+        "date": "2025-11-03",
+        "severity": "critical",
+        "url": "https://reuters.com/illustrative/sunil-verma-red-notice/"
+      }
+    ]
+  },
+  "mca": {
+    "records": [
+      {
+        "din": "00123456",
+        "director_name": "Vikram Joshi",
+        "companies": [
+          {"cin": "U17110MH2014PTC256789", "name": "Prakash Industries Pvt Ltd", "status": "Active"},
+          {"cin": "U74999MH2019PTC332211", "name": "Joshi Logistics LLP", "status": "Active"}
+        ]
+      },
+      {
+        "din": "00765432",
+        "director_name": "Rohan Khanna",
+        "companies": [
+          {"cin": "U70109MH2017PTC298765", "name": "Khanna Holdings Pvt Ltd", "status": "Active"},
+          {"cin": "U67120MH2020PTC345678", "name": "Sapphire Realty LLP", "status": "Strike-off proposed"},
+          {"cin": "U64203MU2021PTC400111", "name": "Coastline Trading FZE (Mauritius)", "status": "Active (foreign)"}
+        ]
+      }
+    ]
+  },
+  "cibil": {
+    "by_pan": {
+      "AAAPM1234A": {"pan": "AAAPM1234A", "signal": "CLEAN", "as_of": "2026-05-01"},
+      "BBBPJ5678B": {"pan": "BBBPJ5678B", "signal": "CLEAN", "as_of": "2026-05-01"},
+      "CCCPK9012C": {"pan": "CCCPK9012C", "signal": "FLAGGED", "notes": "Late EMI x3 in last 12 months", "as_of": "2026-05-01"},
+      "DDDPV3456D": {"pan": "DDDPV3456D", "signal": "DEFAULTER", "notes": "RBI willful defaulter list", "as_of": "2026-05-01"}
+    }
+  },
+  "gst": {
+    "by_gstin": {
+      "27AABCP1234M1Z5": {
+        "gstin": "27AABCP1234M1Z5",
+        "legal_name": "PRAKASH INDUSTRIES PRIVATE LIMITED",
+        "status": "Active",
+        "registration_date": "2014-09-12",
+        "principal_place": "Mumbai, Maharashtra"
+      }
+    }
+  },
+  "offshore": {
+    "records": [
+      {
+        "name": "Rohan Khanna",
+        "leak": "Pandora Papers (illustrative)",
+        "entity": "Coastline Trading FZE",
+        "jurisdiction": "Mauritius",
+        "source": "https://offshoreleaks.icij.org/"
+      }
+    ]
+  }
+}
